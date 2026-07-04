@@ -1,15 +1,20 @@
 <!DOCTYPE html>
 <html lang="en">
 <head>
-    <meta charset="UTF-8">
-    <title>Simple Demo Page</title>
-    <link rel="stylesheet" href="style.css">
+  <meta charset="UTF-8">
+  <title>Simple Counter</title>
+  <link rel="stylesheet" href="style.css">
 </head>
 <body>
-    <h1>Welcome to My Simple Page</h1>
-    <p>This is a minimal HTML/CSS/JS example.</p>
-    <button id="alertBtn">Show Alert</button>
-
-    <script src="script.js"></script>
+  <h1>Simple Counter</h1>
+  <button id="counterBtn">Click me</button>
+  <p>You have clicked the button <span id="counter">0</span> times.</p>
+  <script>
+    let count = 0;
+    document.getElementById('counterBtn').addEventListener('click', () => {
+      count++;
+      document.getElementById('counter').textContent = count;
+    });
+  </script>
 </body>
 </html>
